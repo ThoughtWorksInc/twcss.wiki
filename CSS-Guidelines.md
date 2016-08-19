@@ -1,6 +1,6 @@
 Best practices for writing CSS and Sass. 
 
-Bits blatantly stolen from better guides: [AirBnb](https://github.com/airbnb/css), [Github](http://primercss.io/guidelines/) and [Google](https://google.github.io/styleguide/htmlcssguide.xml).
+Bits blatantly stolen from or inspired by better guides: [AirBnb](https://github.com/airbnb/css), [Github](http://primercss.io/guidelines/), [Google](https://google.github.io/styleguide/htmlcssguide.xml) and ThoughtWork's own [website styleguide](https://showcase.thoughtworks.com/style-guide).
 
 # CSS Formatting
 
