@@ -1,6 +1,6 @@
-Best practices for writing CSS and Sass
+Best practices for writing CSS and Sass. 
 
-Bits stolen from better guides: [AirBnb](https://github.com/airbnb/css), [Github](http://primercss.io/guidelines/) and [Google](https://google.github.io/styleguide/htmlcssguide.xml)
+Bits blatantly stolen from better guides: [AirBnb](https://github.com/airbnb/css), [Github](http://primercss.io/guidelines/) and [Google](https://google.github.io/styleguide/htmlcssguide.xml).
 
 # CSS Formatting
 
@@ -98,12 +98,29 @@ When selectors are heavily nested, you're probably writing CSS that is:
 * Not reusable
 
 ## Property declaration ordering
-* @extend first, or [avoid @extend](https://www.sitepoint.com/avoid-sass-extend/) altogether 
-* @include second
-* properties third
-* Nested selectors, if absolutely necessary, go last with line breaks in between
+1. @extend first, or [avoid @extend](https://www.sitepoint.com/avoid-sass-extend/) altogether 
+2. @include 
+3. Normal properties
+4. Nested selectors, if absolutely necessary, go last with line breaks in between
 
 # Other tips
 ## Javascript hooks
+
+Avoid binding to the same class in both your CSS and JavaScript to avoid breaking functionality when making changes.
+
+Recommend creating JavaScript-specific classes to bind to, prefixed with .js-:
+
+```
+<button class="btn btn-primary js-request-to-book">Request to Book</button>
+```
+
 ## Comments
+* Prefer line comments (// in Sass-land) to block comments
+* Prefer comments on their own line
+* Only write comments for code that isn't self-documenting, for example:
+  * Uses of z-index
+  * Compatibility or browser-specific hacks
+
 ## Methodologies
+
+Besides BEM for naming, ThoughtWorks recommends following [OOCSS](https://www.smashingmagazine.com/2011/12/an-introduction-to-object-oriented-css-oocss/), [SMACSS](https://smacss.com/) and [Atomic Design](http://bradfrost.com/blog/post/atomic-web-design/) patterns. It's a good idea to read up on these methodologies and strategies if you want to write maintainable, scalable code. 
